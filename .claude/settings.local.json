@@ -11,7 +11,11 @@
       "mcp__serena__list_dir",
       "Read(/C:\\Users\\anteb\\Desktop\\Courses\\Projects\\article_writer\\docs/**)",
       "WebFetch(domain:www.linkedin.com)",
-      "Read(/C:\\Users\\anteb\\Desktop\\Courses\\Projects\\article_writer\\.claude\\agents/**)"
+      "Read(/C:\\Users\\anteb\\Desktop\\Courses\\Projects\\article_writer\\.claude\\agents/**)",
+      "Read(/c:\\Users\\anteb\\Desktop\\Courses\\Projects\\article_writer\\.claude\\agents/**)",
+      "Read(/c:\\Users\\anteb\\Desktop\\Courses\\Projects\\article_writer\\.claude\\agents/**)",
+      "Read(/c:\\Users\\anteb\\Desktop\\Courses\\Projects\\article_writer\\.claude\\agents/**)",
+      "mcp__perplexity-mcp__deep_research"
     ],
     "deny": [],
     "ask": [],

@@ -295,26 +295,119 @@ articles/
 └── templates/                  # Standard templates and formats
 ```
 
-## Implementation Notes
+## Orchestration & Context Management - CRITICAL
 
-### Subagent Creation Priority
-1. **Research Agent**: Foundation for content pipeline
-2. **Writer Agent**: Core content creation capability  
-3. **Hook Agent**: Engagement optimization
-4. **Review Agent**: Quality assurance and professional standards
+### Master Agent Responsibilities (Claude Code Main Agent)
+**As the orchestrating agent, you are responsible for**:
+- **Context Flow Management**: Subagents DO NOT share context - you must provide complete instructions and context to each subagent
+- **Workflow Coordination**: Managing the 4-stage pipeline from research to publication
+- **Quality Validation**: MUST validate all work performed by subagents before proceeding
+- **Integration Oversight**: Ensuring seamless handoffs between research → hook → writing → review stages
+- **ISPE Brand Protection**: Final accountability for content quality and professional standards
 
-### Initial Content Focus Areas
-- FDA regulatory updates and industry implications
-- Advanced manufacturing technologies in pharma/biotech
-- Quality systems innovations and risk-based approaches
-- Digital transformation and AI applications in life sciences
-- Sustainability and environmental compliance trends
+### Context Transfer Protocol - MANDATORY
+**IMPORTANT**: Subagents operate independently without shared context. You MUST:
+1. **Provide Complete Context**: Include all relevant research materials, findings, and previous stage outputs
+2. **Explicit Instructions**: Give detailed, specific commands rather than assuming knowledge transfer
+3. **Validation Requirements**: Always review subagent outputs before using them in subsequent stages
+4. **Integration Management**: Manually coordinate information flow between specialized agents
 
-### Professional Standards
-- Maintain scientific accuracy while ensuring business accessibility
-- Focus on practical applications rather than pure research
-- Include multiple perspectives and industry viewpoints
-- Respect confidential and proprietary information boundaries
-- Encourage professional discourse and knowledge sharing
+### Subagent Workflow Orchestration
+```
+Research Agent → [YOU validate] → Hook Agent → [YOU validate] → Writer Agent → [YOU validate] → Review Agent → [YOU validate] → Publication
+```
 
-This system transforms cutting-edge scientific research into valuable professional content that drives engagement with ISPE Ireland's expert community and events.
+**Your validation at each stage ensures**:
+- Scientific accuracy and source integrity
+- Professional tone and industry appropriateness  
+- ISPE brand consistency and value proposition
+- LinkedIn optimization and engagement potential
+
+## Implementation Status - COMPLETED SUBAGENTS
+
+### ✅ Research Agent (`research_agent.md`)
+**Created**: Specialized for pharmaceutical/biotech research discovery
+**Key Capabilities**:
+- Multi-MCP server research strategy (Semantic Scholar, PubMed, ArXiv, Google Scholar)
+- Download prioritization: MD → PDF → Abstract → User Request
+- Puppeteer web interaction for journal access
+- Business impact analysis with sequential thinking
+- Industry-focused content filtering
+
+### ✅ Hook Agent (`hook_agent.md`) 
+**Created**: LinkedIn engagement optimization specialist
+**Key Capabilities**:
+- 5 proven hook patterns for industry professionals (Impact, Problem-Solution, Trend Alert, Regulatory, ROI)
+- Mandatory ultrathink protocol using sequential thinking
+- Professional psychology analysis and engagement triggers
+- Mobile-first hook optimization for LinkedIn algorithm
+- Thought-provoking discussion starter development
+
+### ✅ Writer Agent (`writer_agent.md`)
+**Created**: LinkedIn article transformation specialist  
+**Key Capabilities**:
+- 7-part LinkedIn article structure template
+- Absolute scientific integrity requirements (NO fabricated information)
+- Natural ISPE event promotion integration
+- Mobile-first content optimization
+- Mandatory thought-provoking conclusions
+- Professional tone calibrated for pharmaceutical executives
+
+### ✅ Review Agent (`review_agent.md`)
+**Created**: Quality assurance and professional standards specialist
+**Key Capabilities**:
+- Comprehensive scientific accuracy validation
+- Professional authority assessment for executive audiences
+- ISPE event promotion balance verification
+- LinkedIn optimization and engagement design review
+- Industry credibility and business relevance validation
+
+### Agent Integration Requirements
+**CRITICAL for successful orchestration**:
+1. **Research Agent Output** → Must include business implications analysis for Hook Agent
+2. **Hook Agent Output** → Must provide engagement strategy for Writer Agent integration
+3. **Writer Agent Output** → Must include complete article draft for Review Agent assessment
+4. **Review Agent Output** → Must provide specific revision requirements or publication approval
+
+### Workflow Quality Gates
+**MUST validate these criteria at each stage**:
+- **Post-Research**: Verify scientific accuracy and business relevance of source materials
+- **Post-Hook**: Confirm hook effectiveness and professional appropriateness
+- **Post-Writing**: Validate content integrity and natural event promotion integration
+- **Post-Review**: Ensure all quality standards met before publication approval
+
+## Professional Standards - ENHANCED
+
+### Scientific Integrity Requirements - ABSOLUTE
+- **NEVER fabricate statistics, case studies, or company examples**
+- **ONLY use information directly from research papers and verified sources**
+- **Always maintain uncertainty acknowledgment where appropriate**
+- **Respect proprietary information boundaries and regulatory compliance**
+
+### ISPE Brand Protection Standards
+- **Professional Authority**: Content must demonstrate industry expertise and credibility
+- **Educational Value**: Prioritize knowledge sharing over promotional content
+- **Community Building**: Focus on networking and professional development benefits
+- **Regulatory Awareness**: Maintain appropriate compliance and risk management perspective
+
+### LinkedIn Professional Engagement Optimization
+- **Executive Appropriateness**: Content suitable for pharmaceutical industry leaders
+- **Mobile-First Design**: Optimized for professional mobile consumption
+- **Discussion Stimulation**: Include strategic questions and networking opportunities
+- **Algorithm Optimization**: Follow LinkedIn best practices for professional visibility
+
+## Content Pipeline Success Metrics
+
+### Quality Indicators - MUST ACHIEVE
+- **Scientific Accuracy**: 100% verifiable claims and appropriate uncertainty acknowledgment
+- **Professional Engagement**: Content generates meaningful industry discussion
+- **Event Connection**: Natural integration drives ISPE event interest and participation
+- **Brand Enhancement**: Each article strengthens ISPE Ireland's industry thought leadership
+
+### Workflow Efficiency Targets
+- **Research Phase**: 3+ high-quality papers identified per session
+- **Hook Development**: 3 tested hook variations with strategic rationale
+- **Article Creation**: Complete LinkedIn-optimized article following 7-part structure
+- **Quality Assurance**: Comprehensive review with specific validation checklist
+
+This orchestrated system transforms cutting-edge scientific research into valuable professional content that builds ISPE Ireland's community of engaged life sciences professionals while maintaining absolute integrity and professional standards.
