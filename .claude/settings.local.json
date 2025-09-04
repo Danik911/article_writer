@@ -7,7 +7,11 @@
       "Read(/C:\\Users\\anteb\\Desktop\\Courses\\Projects\\article_writer\\issues/**)",
       "mcp__one-search-mcp__one_search",
       "Read(/c:\\Users\\anteb\\Desktop\\Courses\\Projects\\article_writer\\issues/**)",
-      "Read(/c:\\Users\\anteb\\Desktop\\Courses\\Projects\\article_writer/**)"
+      "Read(/c:\\Users\\anteb\\Desktop\\Courses\\Projects\\article_writer/**)",
+      "mcp__serena__list_dir",
+      "Read(/C:\\Users\\anteb\\Desktop\\Courses\\Projects\\article_writer\\docs/**)",
+      "WebFetch(domain:www.linkedin.com)",
+      "Read(/C:\\Users\\anteb\\Desktop\\Courses\\Projects\\article_writer\\.claude\\agents/**)"
     ],
     "deny": [],
     "ask": [],
