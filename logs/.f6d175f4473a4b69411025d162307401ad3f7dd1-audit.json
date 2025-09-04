@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 14
+    },
+    "auditLog": "C:\\Users\\anteb\\Desktop\\Courses\\Projects\\article_writer\\logs\\.f6d175f4473a4b69411025d162307401ad3f7dd1-audit.json",
+    "files": [
+        {
+            "date": 1756988237571,
+            "name": "C:\\Users\\anteb\\Desktop\\Courses\\Projects\\article_writer\\logs\\mcp-puppeteer-2025-09-04.log",
+            "hash": "39d8e1e7c879e7caf9e36ba89cee2b66173b4a5cb78ca666c68651af625eef01"
+        }
+    ],
+    "hashType": "sha256"
+}

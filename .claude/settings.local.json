@@ -1,0 +1,52 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Read(/C:\\Users\\anteb\\Desktop\\Courses\\Projects\\article_writer\\issues/**)",
+      "Read(/C:\\Users\\anteb\\Desktop\\Courses\\Projects\\article_writer/**)",
+      "Read(/C:\\Users\\anteb\\Desktop\\Courses\\Projects\\article_writer\\issues/**)",
+      "mcp__one-search-mcp__one_search",
+      "Read(/c:\\Users\\anteb\\Desktop\\Courses\\Projects\\article_writer\\issues/**)",
+      "Read(/c:\\Users\\anteb\\Desktop\\Courses\\Projects\\article_writer/**)"
+    ],
+    "deny": [],
+    "ask": [],
+    "additionalDirectories": [
+      "C:\\mnt\\c\\Users\\anteb\\Desktop\\Courses\\Projects\\thesis_project"
+    ]
+  },
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": [
+    "sequential-thinking",
+    "filesystem",
+    "context7",
+    "puppeteer",
+    "perplexity-mcp",
+    "one-search-mcp",
+    "task-master-ai"
+  ],
+  "hooks": {
+    "Stop": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell.exe -ExecutionPolicy Bypass -File \"C:\\Users\\anteb\\Desktop\\Courses\\Projects\\thesis_project\\.claude\\hook_wrapper.ps1\""
+          }
+        ]
+      }
+    ],
+    "Notification": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell.exe -ExecutionPolicy Bypass -File \"C:\\Users\\anteb\\Desktop\\Courses\\Projects\\thesis_project\\.claude\\hook_wrapper.ps1\""
+          }
+        ]
+      }
+    ]
+  }
+}
