@@ -15,7 +15,9 @@
       "Read(/c:\\Users\\anteb\\Desktop\\Courses\\Projects\\article_writer\\.claude\\agents/**)",
       "Read(/c:\\Users\\anteb\\Desktop\\Courses\\Projects\\article_writer\\.claude\\agents/**)",
       "Read(/c:\\Users\\anteb\\Desktop\\Courses\\Projects\\article_writer\\.claude\\agents/**)",
-      "mcp__perplexity-mcp__deep_research"
+      "mcp__perplexity-mcp__deep_research",
+      "WebFetch(domain:www.eventbrite.ie)",
+      "mcp__sequential-thinking__sequentialthinking"
     ],
     "deny": [],
     "ask": [],
